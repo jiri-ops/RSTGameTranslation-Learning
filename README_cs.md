@@ -4,6 +4,8 @@
 
 Upravená verze programu [RSTGameTranslation](https://github.com/thanhkeke97/RSTGameTranslation) od Thanh Phama. Vznikla pro děti, které hrají hry v angličtině a ještě jí nerozumějí: text si nejdřív zkusí přečíst samy a překlad mají po ruce.
 
+**[Stáhnout pro Windows](https://github.com/jiri-ops/RSTGameTranslation-Learning/releases/latest)**: zip rozbalte mimo Program Files a spusťte `rst.exe`. Nic dalšího se neinstaluje. Program není digitálně podepsaný, takže Windows mohou při prvním spuštění zobrazit varování.
+
 ## Jak to funguje
 Ve hře mačkejte **F8**:
 
@@ -28,7 +30,7 @@ Komunitní překlady patří svým autorům, proto **nejsou součástí programu
 |---|---|---|---|
 | Subnautica 2 | čeština | [NeonFox Loc na Komunitních překladech](https://komunitni-preklady.org/preklad/subnautica-2) | `app/Learning/Packs/subnautica2/cs/` |
 
-Stačí soubor `.pak`. Do hry překlad neinstalujte, ta musí zůstat v jazyce, který se učíte. Bez souborů funguje výuka se strojovým překladem.
+Ve staženém programu je složka hned vedle `rst.exe`, bez `app/`. Stačí soubor `.pak`. Do hry překlad neinstalujte, ta musí zůstat v jazyce, který se učíte. Bez souborů funguje výuka se strojovým překladem.
 
 ### Přidání hry nebo jazyka
 Vytvořte `app/Learning/Packs/<hra>/pack.json` podle [vzoru](app/Learning/Packs/subnautica2/pack.json):

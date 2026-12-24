@@ -4,6 +4,8 @@
 
 A modified version of [RSTGameTranslation](https://github.com/thanhkeke97/RSTGameTranslation) by Thanh Pham. It was made for children who play games in English and do not understand it yet: they try to read the text first, with the translation one key away.
 
+**[Download for Windows](https://github.com/jiri-ops/RSTGameTranslation-Learning/releases/latest)**: extract the zip outside Program Files and run `rst.exe`. Nothing else has to be installed. The program is not digitally signed, so Windows may show a warning on the first start.
+
 ## How it works
 Press **F8** in the game:
 
@@ -28,7 +30,7 @@ Community translations belong to their authors, so they are **not part of this r
 |---|---|---|---|
 | Subnautica 2 | Czech | [NeonFox Loc at Komunitní překlady](https://komunitni-preklady.org/preklad/subnautica-2) | `app/Learning/Packs/subnautica2/cs/` |
 
-The `.pak` file is enough. Do not install the translation into the game, which has to stay in the language you are learning. Without the files, the learning mode uses machine translation.
+In the downloaded program the folder is next to `rst.exe`, without `app/`. The `.pak` file is enough. Do not install the translation into the game, which has to stay in the language you are learning. Without the files, the learning mode uses machine translation.
 
 ### Adding a game or a language
 Create `app/Learning/Packs/<game>/pack.json` like [this one](app/Learning/Packs/subnautica2/pack.json):

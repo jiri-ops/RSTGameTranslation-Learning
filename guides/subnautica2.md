@@ -4,27 +4,24 @@
 
 Play Subnautica 2 in English and see the translation only when you need it. Works the same for the Steam and Epic versions. The example uses Czech, the language with a community translation; other languages use machine translation.
 
-You need 64-bit Windows 10 (2004) or 11 and the [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0).
+You need 64-bit Windows 10 (2004) or 11.
 
 ## 1. Get the program
-There is no ready-made download yet. Download this repository (**Code → Download ZIP**), extract it outside Program Files and run this in its folder:
+1. Download `RSTGameTranslation-Learning-….zip` from the [latest release](https://github.com/jiri-ops/RSTGameTranslation-Learning/releases/latest).
+2. Extract the whole zip somewhere you can write to, such as Documents, not into Program Files.
 
-```powershell
-dotnet build RST.csproj -c Release
-```
-
-The program is then `app\rst.exe`.
+The program is not digitally signed, so Windows may show a warning when you first run `rst.exe`.
 
 ## 2. Prepare Windows
 Add English in *Settings → Time & language → Language & region → Add a language → English (United States)*, including text recognition and text-to-speech. The program tells you if one of them is missing.
 
 ## 3. Set the languages
 1. Run `rst.exe`. In the main window, choose **English** as the source language and your language as the target language.
-2. Open **Settings → Translation**, choose **Firefox Translations** and click **Download** to get the offline model. It translates texts the community translation does not have.
+2. Open **Settings → Translation**, choose **Firefox Translations** and click **Download** to get the offline model. For English → Czech it is already included. The model translates texts the community translation does not have.
 
 ## 4. Add the community translation (Czech, optional)
 1. Download it from [Komunitní překlady](https://komunitni-preklady.org/preklad/subnautica-2). Authors: NeonFox Loc (FireFOXX, Matrixcz, Hermes).
-2. Copy `Subnautica2-Windows_P.pak` into `app\Learning\Packs\subnautica2\cs\`. Create the `cs` folder if it is not there. The `.ucas` and `.utoc` files are not needed.
+2. Copy `Subnautica2-Windows_P.pak` into `Learning\Packs\subnautica2\cs\` next to `rst.exe`. Create the `cs` folder if it is not there. The `.ucas` and `.utoc` files are not needed.
 
 The files belong to their authors, so please do not share them further. The website may warn that the translation does not match the current game version. That concerns installing it into the game; here, texts that have changed are simply translated by machine.
 

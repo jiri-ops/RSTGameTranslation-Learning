@@ -4,27 +4,24 @@
 
 Hrajte Subnauticu 2 v angličtině a překlad si zobrazte, jen když ho potřebujete. Postup je stejný pro Steam i Epic.
 
-Potřebujete 64bitové Windows 10 (2004) nebo 11 a [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0).
+Potřebujete 64bitové Windows 10 (2004) nebo 11.
 
 ## 1. Získejte program
-Hotový program ke stažení zatím není. Stáhněte tento repozitář (**Code → Download ZIP**), rozbalte ho mimo Program Files a v jeho složce spusťte:
+1. Z [posledního vydání](https://github.com/jiri-ops/RSTGameTranslation-Learning/releases/latest) stáhněte `RSTGameTranslation-Learning-….zip`.
+2. Celý zip rozbalte tam, kam smíte zapisovat, třeba do Dokumentů, ne do Program Files.
 
-```powershell
-dotnet build RST.csproj -c Release
-```
-
-Program pak najdete jako `app\rst.exe`.
+Program není digitálně podepsaný, takže Windows mohou při prvním spuštění `rst.exe` zobrazit varování.
 
 ## 2. Připravte Windows
 Přidejte angličtinu: *Nastavení → Čas a jazyk → Jazyk a oblast → Přidat jazyk → English (United States)*, včetně rozpoznávání textu a převodu textu na řeč. Když něco chybí, program to napíše.
 
 ## 3. Nastavte jazyky
 1. Spusťte `rst.exe`. V hlavním okně zvolte jako zdrojový jazyk **angličtinu** a jako cílový **češtinu**.
-2. V **Nastavení → Překlad** zvolte **Firefox Translations** a klikněte na **Stáhnout**. Tento offline model přeloží texty, které v komunitní češtině nejsou.
+2. Offline model pro překlad do češtiny je už přibalený, přeloží texty, které v komunitní češtině nejsou. Pro jiný jazyk ho stáhněte v **Nastavení → Překlad**: zvolte **Firefox Translations** a klikněte na **Stáhnout**.
 
 ## 4. Přidejte komunitní češtinu (nepovinné)
 1. Stáhněte ji z [Komunitních překladů](https://komunitni-preklady.org/preklad/subnautica-2). Autoři: NeonFox Loc (FireFOXX, Matrixcz, Hermes).
-2. Soubor `Subnautica2-Windows_P.pak` zkopírujte do `app\Learning\Packs\subnautica2\cs\`. Pokud složka `cs` neexistuje, vytvořte ji. Soubory `.ucas` a `.utoc` nejsou potřeba.
+2. Soubor `Subnautica2-Windows_P.pak` zkopírujte do `Learning\Packs\subnautica2\cs\` vedle `rst.exe`. Pokud složka `cs` neexistuje, vytvořte ji. Soubory `.ucas` a `.utoc` nejsou potřeba.
 
 Soubory patří svým autorům, proto je prosím nešiřte dál. Web může upozornit, že překlad neodpovídá aktuální verzi hry. To se týká instalace do hry; tady se změněné texty prostě přeloží strojově.
 
