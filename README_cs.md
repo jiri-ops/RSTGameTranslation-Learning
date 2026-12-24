@@ -13,6 +13,8 @@ Ve hře mačkejte **F8**:
 
 Program jen čte obrazovku, do hry nezasahuje. Hra musí běžet v okně nebo v okně bez okrajů.
 
+**Hrajete Subnauticu 2?** Postupujte podle [návodu krok za krokem](guides/subnautica2_cs.md).
+
 ## Jazyky
 - **Učený jazyk a jazyk překladu** vyberete v hlavním okně jako zdrojový a cílový jazyk. Dvojice s angličtinou je nejlepší, ostatní se překládají přes ni.
 - Pro učený jazyk potřebují Windows rozpoznávání textu a hlas: *Nastavení → Čas a jazyk → Jazyk a oblast → Přidat jazyk*.

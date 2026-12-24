@@ -13,6 +13,8 @@ Press **F8** in the game:
 
 The program only reads the screen and does not touch the game. Run the game in a window or a borderless window.
 
+**Playing Subnautica 2?** Follow the [step-by-step guide](guides/subnautica2.md).
+
 ## Languages
 - **The language to learn and the language of the translation** are the source and target language in the main window. Pairs with English work best, the others are translated through it.
 - Windows needs text recognition and a voice for the language to learn: *Settings → Time & language → Language & region → Add a language*.
