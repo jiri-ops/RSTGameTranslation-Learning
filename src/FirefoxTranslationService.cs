@@ -168,7 +168,7 @@ namespace RSTGameTranslation
         }
 
         // Runs on a pool thread; the engine is used by one thread at a time
-        private static string[]? TranslateBatch(List<string> texts, string source, string target)
+        internal static string[]? TranslateBatch(List<string> texts, string source, string target)
         {
             List<FirefoxTranslationModels.Pair> chain = FirefoxTranslationModels.ResolveChain(source, target);
             if (chain.Count == 0)

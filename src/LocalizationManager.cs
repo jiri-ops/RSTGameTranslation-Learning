@@ -57,6 +57,30 @@ namespace RSTGameTranslation
 
         public LocalizationManager Strings => this;
 
+        /// <summary>Interface languages: every file in the Languages folder, with its own name for itself.</summary>
+        public static List<(string Code, string Name)> GetAvailableLanguages()
+        {
+            var languages = new List<(string Code, string Name)>();
+            string folder = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Languages");
+            if (!Directory.Exists(folder))
+                return languages;
+            foreach (string file in Directory.GetFiles(folder, "*.json"))
+            {
+                string code = Path.GetFileNameWithoutExtension(file);
+                try
+                {
+                    var texts = JsonConvert.DeserializeObject<Dictionary<string, string>>(File.ReadAllText(file));
+                    languages.Add((code, texts?.GetValueOrDefault("Language_NativeName") ?? code));
+                }
+                catch (JsonException ex)
+                {
+                    Console.WriteLine($"Error reading language {code}: {ex.Message}");
+                }
+            }
+            languages.Sort((a, b) => string.Compare(a.Name, b.Name, StringComparison.CurrentCultureIgnoreCase));
+            return languages;
+        }
+
         private LocalizationManager()
         {
             _strings = new Dictionary<string, string>();

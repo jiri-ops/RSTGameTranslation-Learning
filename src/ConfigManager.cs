@@ -65,6 +65,7 @@ namespace RSTGameTranslation
         public const string HOTKEY_AUDIO_SERVICE = "hotkey_audio_service";
         public const string HOTKEY_SWAP_LANGUAGES = "hotkey_swap_languages";
         public const string HOTKEY_RETRY_TRANSLATION = "hotkey_retry_translation";
+        public const string HOTKEY_LEARNING = "hotkey_learning";
         public const string HOTKEY_TOGGLE_EXCLUDE_REGIONS = "hotkey_toggle_exclude_regions";
 
         // Config keys
@@ -488,7 +489,7 @@ namespace RSTGameTranslation
             _configValues[OLLAMA_TOP_K] = (40).ToString(CultureInfo.InvariantCulture);
             _configValues[LM_STUDIO_MODEL] = "google/gemma-3-4b";
             _configValues[SOURCE_LANGUAGE] = "en";
-            _configValues[TARGET_LANGUAGE] = "vi";
+            _configValues[TARGET_LANGUAGE] = SystemLanguage.TranslationLanguage;
             _configValues[ELEVENLABS_API_KEY] = "<your API key here>";
             _configValues[ELEVENLABS_VOICE] = "21m00Tcm4TlvDq8ikWAM";
             _configValues[ELEVENLABS_MODEL] = "eleven_flash_v2_5";
@@ -549,6 +550,7 @@ namespace RSTGameTranslation
             _configValues[HOTKEY_AUDIO_SERVICE] = "ALT+K";
             _configValues[HOTKEY_SWAP_LANGUAGES] = "ALT+V";
             _configValues[HOTKEY_RETRY_TRANSLATION] = "ALT+T";
+            _configValues[HOTKEY_LEARNING] = "F8";
             _configValues[HOTKEY_TOGGLE_EXCLUDE_REGIONS] = "ALT+X";
             _configValues[SHOW_ICON_SIGNAL] = "true";
             _configValues[AUTO_OCR] = "true";
@@ -566,7 +568,7 @@ namespace RSTGameTranslation
             _configValues[TEXT_COLOR_FILTER_ENABLED] = "false";
             _configValues[TEXT_COLOR_FILTER_COLOR] = "#FFFFFF";
             _configValues[TEXT_COLOR_FILTER_TOLERANCE] = DEFAULT_TEXT_COLOR_FILTER_TOLERANCE.ToString(CultureInfo.InvariantCulture);
-            _configValues[LANGUAGE_INTERFACE] = "en";
+            _configValues[LANGUAGE_INTERFACE] = SystemLanguage.InterfaceLanguage;
             _configValues[CUSTOM_API_KEY] = "";
             _configValues[CUSTOM_API_URL] = "";
             _configValues[CUSTOM_API_MODEL] = "";
@@ -1150,6 +1152,7 @@ namespace RSTGameTranslation
             ["Audio Service"] = (HOTKEY_AUDIO_SERVICE, "ALT+K"),
             ["Swap Languages"] = (HOTKEY_SWAP_LANGUAGES, "ALT+V"),
             ["Retry Translation"] = (HOTKEY_RETRY_TRANSLATION, "ALT+T"),
+            ["Learning"] = (HOTKEY_LEARNING, "F8"),
             ["Select Exclude Region"] = (HOTKEY_TOGGLE_EXCLUDE_REGIONS, "ALT+X"),
             ["Toggle Exclude Regions"] = (HOTKEY_TOGGLE_EXCLUDE_REGIONS, "ALT+X"),
         };

@@ -418,3 +418,7 @@ ocrstuff*/
 mockups/*
 docs/*
 .vscode/*
+#learning packs: descriptions only, community translations belong to their authors
+!app/Learning
+app/Learning/**/*.pak
+app/Learning/**/*.locres

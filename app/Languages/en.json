@@ -1,4 +1,5 @@
 {
+  "Language_NativeName": "English",
   "App_Title": "Game Translation Tool",
   "App_Description": "Game Translation Made Simple",
   "Btn_Start": "Start",
@@ -791,5 +792,15 @@
   "Tip_GeminiDocs": "Open the Gemini model documentation in your browser.",
   "Lang_AutoDetect": "Auto-detect",
   "Title_ServiceLanguageNotSupported": "Language not supported",
-  "Msg_ServiceLanguageNotSupported": "{0} cannot translate {1}.\n\nChoose another language, or switch to a translation service that supports it (for example Google Translate or an AI service)."
+  "Msg_ServiceLanguageNotSupported": "{0} cannot translate {1}.\n\nChoose another language, or switch to a translation service that supports it (for example Google Translate or an AI service).",
+  "Lbl_LearningKey": "Learn: original, then translation",
+  "Learning_Reading": "Reading the texts…",
+  "Learning_HintTranslated": "White is the community translation, yellow is a machine translation and may be wrong. {0} or Esc returns to the game.",
+  "Learning_NoVoice": "Windows has no voice for this language, so the text cannot be read aloud: {0}",
+  "Learning_Error_NoText": "No text was found on the screen. {0} returns to the game.",
+  "Learning_Error_ReadFailed": "The screen could not be read. {0} returns to the game.",
+  "Learning_HintOriginal": "Try to understand the original first. Click a text to hear it and see its translation. {0} translates everything, Esc returns to the game.",
+  "Learning_Error_OcrLanguageMissing": "Windows cannot read this language yet: {1}. Ask an adult to add it in Windows settings. {0} returns to the game.",
+  "Learning_Notice_CommunityFilesMissing": "For adults: this game has a community translation at {0}. Save its files (.pak) into {1}",
+  "Learning_Notice_ModelMissing": "For adults: some texts have no translation, because the offline model is not downloaded ({0} → {1}). In Settings → Translation choose Firefox Translations and click Download."
 }

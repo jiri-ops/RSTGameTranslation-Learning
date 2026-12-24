@@ -25,6 +25,7 @@ namespace RSTGameTranslation
         public static event EventHandler? ClearAreasRequested;
         public static event EventHandler? RetryTranslationRequested;
         public static event EventHandler? ToggleExcludeRegionsRequested;
+        public static event EventHandler? LearningRequested;
         
         #endregion
         
@@ -120,6 +121,7 @@ namespace RSTGameTranslation
             ("Audio Service", () => AudioServiceToggleRequested?.Invoke(null, EventArgs.Empty)),
             ("Swap Languages", () => SwapLanguagesRequested?.Invoke(null, EventArgs.Empty)),
             ("Retry Translation", () => RetryTranslationRequested?.Invoke(null, EventArgs.Empty)),
+            ("Learning", () => LearningRequested?.Invoke(null, EventArgs.Empty)),
             ("Select Exclude Region", () => ToggleExcludeRegionsRequested?.Invoke(null, EventArgs.Empty)),
         };
 

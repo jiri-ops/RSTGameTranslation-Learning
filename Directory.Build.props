@@ -1,0 +1,9 @@
+<Project>
+  <!-- The target framework (net9.0-windows10...) already brings the WinRT projection. The generator
+       of the CsWinRT package would need the Windows SDK 10.0.19041 to be installed. -->
+  <PropertyGroup>
+    <CsWinRTEnabled>false</CsWinRTEnabled>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <CsWinRTGenerateProjection>false</CsWinRTGenerateProjection>
+  </PropertyGroup>
+</Project>

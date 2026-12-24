@@ -1382,6 +1382,7 @@ namespace RSTGameTranslation
             ("Audio Service", "Btn_AudioService", "hotKeyAudio"),
             ("Swap Languages", "Lbl_SwapLanguages", "hotKeySwapLanguages"),
             ("Retry Translation", "Lbl_TranslationRetry", "hotKeyRetryTranslate"),
+            ("Learning", "Lbl_LearningKey", "hotKeyLearning"),
             ("Select Exclude Region", "Lbl_SelectExcludeRegion", "hotKeyToggleExcludeRegions"),
         };
 

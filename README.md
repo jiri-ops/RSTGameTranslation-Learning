@@ -1,3 +1,58 @@
+# 🎓 RSTGameTranslation: learn a language from games
+
+**English** • [Čeština](README_cs.md)
+
+A modified version of [RSTGameTranslation](https://github.com/thanhkeke97/RSTGameTranslation) by Thanh Pham. It was made for children who play games in English and do not understand it yet: they try to read the text first, with the translation one key away.
+
+## How it works
+Press **F8** in the game:
+
+1. The screen freezes and the original texts stand out. Clicking a text reads it aloud and translates it.
+2. The translation of everything is added: white from the community, yellow from a machine.
+3. Back to the game (**Esc** works too).
+
+The program only reads the screen and does not touch the game. Run the game in a window or a borderless window.
+
+## Languages
+- **The language to learn and the language of the translation** are the source and target language in the main window. Pairs with English work best, the others are translated through it.
+- Windows needs text recognition and a voice for the language to learn: *Settings → Time & language → Language & region → Add a language*.
+- Machine translation runs offline. Download the model for your pair in *Settings → Translation → Firefox Translations*.
+- **Interface languages** are files, `app/Languages/<code>.json`; a new one appears in the list by itself.
+
+## Community translations
+Community translations belong to their authors, so they are **not part of this repository**. It only has the link and a place for the files you download yourself:
+
+| Game | Language | Translation | Folder for the files |
+|---|---|---|---|
+| Subnautica 2 | Czech | [NeonFox Loc at Komunitní překlady](https://komunitni-preklady.org/preklad/subnautica-2) | `app/Learning/Packs/subnautica2/cs/` |
+
+The `.pak` file is enough. Do not install the translation into the game, which has to stay in the language you are learning. Without the files, the learning mode uses machine translation.
+
+### Adding a game or a language
+Create `app/Learning/Packs/<game>/pack.json` like [this one](app/Learning/Packs/subnautica2/pack.json):
+
+- `processes`: name of the game's program without `.exe`, `*` is allowed,
+- `source_language`: the language the translation was made from,
+- `translations`: `language`, `author` and `url` for each language.
+
+Uncompressed `.pak` and `.locres` files of Unreal Engine games are supported.
+
+## Building
+Needs the .NET 9 SDK. The program is then `app\rst.exe`.
+
+```powershell
+dotnet build RST.csproj -c Release
+```
+```powershell
+dotnet test tests/Learning.Tests
+```
+
+What this version changes is listed in [CHANGES.md](CHANGES.md). The licence is [GPL-3.0](LICENSE.md). Please report problems with the learning mode here, not to the original author.
+
+---
+
+*The original README follows. Its downloads lead to the original program, without the learning mode.*
+
 <div align="center">
 
 # 🎮 RSTGameTranslation

@@ -79,6 +79,7 @@ namespace RSTGameTranslation
             "Audio Service",
             "Swap Languages",
             "Retry Translation",
+            "Learning",
         };
 
         public static bool IsSupportedFunction(string function) => _supportedFunctions.Contains(function);

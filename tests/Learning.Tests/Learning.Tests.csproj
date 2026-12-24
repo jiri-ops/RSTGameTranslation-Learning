@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\Learning\PhraseBook.cs" />
+    <Compile Include="..\..\src\Learning\TextBlocks.cs" />
+    <Compile Include="..\..\src\Learning\LearningPack.cs" />
+    <Compile Include="..\..\src\Learning\ScriptRules.cs" />
+    <None Include="..\..\app\Languages\*.json" Link="Languages\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\app\Learning\Packs\**\pack.json" Link="Packs\%(RecursiveDir)pack.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -319,6 +319,8 @@ namespace RSTGameTranslation
 
             _this = this;
             InitializeComponent();
+            foreach (var (code, name) in LocalizationManager.GetAvailableLanguages())
+                languageSelector.Items.Add(new ComboBoxItem { Content = name, Tag = code });
             LanguageCatalog.FillComboBox(sourceLanguageComboBox, includeAuto: true);
             LanguageCatalog.FillComboBox(targetLanguageComboBox, includeAuto: false);
             GetVersionWindows();
@@ -491,6 +493,19 @@ namespace RSTGameTranslation
                     Console.WriteLine($"Error retrying translation via hotkey: {ex.Message}");
                 }
             };
+
+            // Learning mode: freeze the screen, show English, then the translation
+            KeyboardShortcuts.LearningRequested += (s, e) => Dispatcher.BeginInvoke(async () =>
+            {
+                try
+                {
+                    await Learning.LearningController.Instance.NextStepAsync();
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error in learning mode: {ex}");
+                }
+            });
 
             // Select exclude region hotkey
             KeyboardShortcuts.ToggleExcludeRegionsRequested += (s, e) =>

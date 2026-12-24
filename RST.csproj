@@ -81,6 +81,8 @@
     <ApplicationDefinition Include="src\App.xaml" />
     <Page Include="src\**\*.xaml" Exclude="src\App.xaml" />
     <None Include="app.manifest" />
+    <!-- oneocr.dll is loaded from the folder of rst.exe -->
+    <None Include="app\OneOcr\*" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
   
   <ItemGroup>

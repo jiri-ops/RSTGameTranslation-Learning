@@ -254,7 +254,8 @@ namespace RSTGameTranslation
                 };
                 _loadingBar.BeginAnimation(Border.WidthProperty, loadingAnimation);
 
-                CheckForUpdates();
+                // No update check: a new RST release would replace this modified version, learning mode included
+                CloseSplashAfterDelay(2000);
             });
         }
 

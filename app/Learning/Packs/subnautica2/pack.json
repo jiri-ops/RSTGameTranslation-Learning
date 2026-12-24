@@ -1,0 +1,13 @@
+{
+  "name": "Subnautica 2",
+  "name_en": "Subnautica 2",
+  "processes": ["Subnautica2*"],
+  "source_language": "en",
+  "translations": [
+    {
+      "language": "cs",
+      "author": "NeonFox Loc (FireFOXX, Matrixcz, Hermes)",
+      "url": "https://komunitni-preklady.org/preklad/subnautica-2"
+    }
+  ]
+}

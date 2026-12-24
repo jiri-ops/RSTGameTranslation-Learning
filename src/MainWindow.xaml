@@ -1274,6 +1274,15 @@
                                         </Border>
                                         <Border Style="{StaticResource HotkeyItem}" MinWidth="220">
                                             <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                                                <TextBlock Text="{Binding Source={x:Static local:LocalizationManager.Instance}, Path=Strings[Lbl_LearningKey]}" 
+                                                           Foreground="{DynamicResource MutedBrush}" FontSize="12" VerticalAlignment="Center"/>
+                                                <Border Grid.Column="1" Style="{StaticResource HotkeyKey}">
+                                                    <TextBlock x:Name="hotKeyLearning" Text="F8" FontFamily="Consolas" FontSize="11" Foreground="{DynamicResource TextBrush}"/>
+                                                </Border>
+                                            </Grid>
+                                        </Border>
+                                        <Border Style="{StaticResource HotkeyItem}" MinWidth="220">
+                                            <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
                                                 <TextBlock Text="{Binding Source={x:Static local:LocalizationManager.Instance}, Path=Strings[Lbl_SelectExcludeRegion]}" 
                                                            Foreground="{DynamicResource MutedBrush}" FontSize="12" VerticalAlignment="Center"/>
                                                 <Border Grid.Column="1" Style="{StaticResource HotkeyKey}">
@@ -1366,13 +1375,6 @@
                             <ComboBox x:Name="languageSelector" Width="110" Height="26" Padding="8,4"
                                       VerticalAlignment="Center" SelectionChanged="LanguageSelector_SelectionChanged"
                                       Style="{StaticResource ThemedComboBox}">
-                                <ComboBoxItem Content="English" Tag="en"/>
-                                <ComboBoxItem Content="Tiếng Việt" Tag="vi"/>
-                                <ComboBoxItem Content="中文" Tag="zh_cn"/>
-                                <ComboBoxItem Content="日本語" Tag="ja"/>
-                                <ComboBoxItem Content="한국어" Tag="ko"/>
-                                <ComboBoxItem Content="Русский" Tag="ru"/>
-                                <ComboBoxItem Content="Brasil" Tag="pt_br"/>
                             </ComboBox>
 
                             <TextBlock Text="|" Foreground="{DynamicResource BorderBrush}" Margin="16,0" VerticalAlignment="Center"/>

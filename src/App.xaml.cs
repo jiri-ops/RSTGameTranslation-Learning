@@ -149,7 +149,9 @@ public partial class App : Application
             arg => string.Equals(arg, StartupManager.AutostartArgument, StringComparison.OrdinalIgnoreCase));
 
         // Started at sign-in while RST is already open: nothing to do, and no reason to pop its window up
-        if (!AcquireSingleInstance(showRunningInstance: !startedWithWindows))
+        // (the learning-mode check has no window or hotkeys, so it may run next to it)
+        bool learningCheck = e.Args.Length == 4 && e.Args[0] == "--learning-render";
+        if (!learningCheck && !AcquireSingleInstance(showRunningInstance: !startedWithWindows))
         {
             Shutdown(0);
             return;
@@ -186,6 +188,15 @@ public partial class App : Application
         // corrupting config values and other serialized data.
         CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
         CultureInfo.DefaultThreadCurrentUICulture = CultureInfo.InvariantCulture;
+
+        // Developer check of the learning mode on a saved screenshot, without the rest of the app
+        if (e.Args.Length == 4 && e.Args[0] == "--learning-render")
+        {
+            LocalizationManager.Instance.CurrentLanguage = ConfigManager.Instance.GetLanguageInterface();
+            Learning.LearningController.Instance.RenderAsync(e.Args[1], e.Args[2], e.Args[3])
+                .ContinueWith(t => Dispatcher.Invoke(() => Shutdown(t.IsFaulted ? 1 : 0)));
+            return;
+        }
 
         // Apply theme
         ThemeManager.ApplyTheme(ConfigManager.Instance.IsDarkModeEnabled());
